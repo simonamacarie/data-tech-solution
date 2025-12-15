@@ -1,0 +1,5 @@
+permit_template_id,permit_status,min_time_to_reject,max_time_to_reject
+10,REJECTED,0 days,0 days 00:06:00
+20,REJECTED,0 days,0 days 00:24:00
+30,REJECTED,0 days,0 days 01:26:24
+40,REJECTED,0 days,0 days 02:48:28.800000

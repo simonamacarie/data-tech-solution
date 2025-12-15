@@ -1,0 +1,16 @@
+- expiration_time: !!python/object/apply:pandas._libs.tslibs.timedeltas._timedelta_unpickle
+  - 18000000000000
+  - 10
+  permit_template_id: 10
+- expiration_time: !!python/object/apply:pandas._libs.tslibs.timedeltas._timedelta_unpickle
+  - 36000000000000
+  - 10
+  permit_template_id: 20
+- expiration_time: !!python/object/apply:pandas._libs.tslibs.timedeltas._timedelta_unpickle
+  - 86400000000000
+  - 10
+  permit_template_id: 30
+- expiration_time: !!python/object/apply:pandas._libs.tslibs.timedeltas._timedelta_unpickle
+  - 129600000000000
+  - 10
+  permit_template_id: 40
